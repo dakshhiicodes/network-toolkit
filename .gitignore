@@ -3,17 +3,17 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
-# Virtual environments
-.venv/
-venv/
-env/
-
 # Pytest
 .pytest_cache/
 
 # VS Code
 .vscode/
 
-# OS files
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
 .DS_Store
 Thumbs.db

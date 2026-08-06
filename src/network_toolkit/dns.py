@@ -5,9 +5,18 @@ This module provides reusable helper functions for
 performing DNS lookups and retrieving DNS records.
 """
 
-import socket
+import socket 
+from typing import TypedDict 
 
-def dns_lookup(domain: str) -> dict:
+class DNSResult(TypedDict):
+    """
+    represents dns of a typed dictionary lookup result
+    """
+    domain: str
+    addresses: list[str]
+    count: int
+
+def dns_lookup(domain: str) -> DNSResult:
     """
     Resolve a domain name to its IP addresses.
     
@@ -49,7 +58,8 @@ def dns_lookup(domain: str) -> dict:
     except socket.gaierror as error:
         raise ValueError(
             f"Unable to resolve domain '{domain}'."
-        ) from error
+        ) from error 
+    
 
 
 
