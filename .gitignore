@@ -3,17 +3,21 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
+# Virtual environments
+.venv/
+venv/
+env/
+
 # Pytest
 .pytest_cache/
 
 # VS Code
 .vscode/
 
-# Virtual environments
-.venv/
-venv/
-env/
-
 # OS
 .DS_Store
 Thumbs.db
+
+# Build artifacts
+build/
+dist/
